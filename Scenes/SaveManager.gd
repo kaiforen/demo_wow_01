@@ -5,7 +5,7 @@ extends Node
 # ------------------------------------------------------------
 const SAVE_DIR := "user://saves/"
 const SAVE_FILE := "players.save"
-const SAVE_VERSION := 3
+const SAVE_VERSION := 4
 
 # Флаг: предыдущая загрузка сейва завершилась ошибкой
 var _last_load_failed := false
@@ -184,6 +184,7 @@ func _serialize(player: PlayerData) -> Dictionary:
 		"weapon_damage": player.weapon_damage,
 		"armor": player.armor,
 		"inventory": player.inventory,   # v3: сериализуемые записи инвентаря {id, count}
+		"abilities": player.abilities,    # v4: id выученных способностей
 	}
 
 # ------------------------------------------------------------
@@ -220,6 +221,15 @@ func _deserialize(data: Dictionary) -> PlayerData:
 		inv.append({"id": "health_potion", "count": 2})
 		inv.append({"id": "mana_potion", "count": 2})
 	player.inventory = inv
+	
+	# v4: выученные способности (старые сейвы -> пустой список)
+	var ab: Array[String] = []
+	if data.has("abilities"):
+		var ab_raw = data.get("abilities")
+		if ab_raw is Array:
+			for a in ab_raw:
+				ab.append(str(a))
+	player.abilities = ab
 	return player
 
 # ------------------------------------------------------------

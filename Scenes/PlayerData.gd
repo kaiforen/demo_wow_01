@@ -25,3 +25,12 @@ extends Resource
 # Инвентарь (сериализуемые записи {id, count})
 # ------------------------------------------------------------
 @export var inventory: Array[Dictionary] = []
+
+# ------------------------------------------------------------
+# Выученные способности (id из AbilityRegistry) — Этап 2 roadmap
+# ------------------------------------------------------------
+@export var abilities: Array[String] = []
+
+# Класс персонажа в нижнем регистре ("warrior"/"rogue"/"mage")
+func class_key() -> String:
+	return character_class.to_lower()

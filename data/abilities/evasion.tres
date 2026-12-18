@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Ability" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"evasion"
+display_name = "Танец теней"
+description = "Щит уклонения: следующие 4 сек атаки проходят сквозь вас."
+branch = "AGI"
+tier = 2
+requires = Array[StringName]([&"backstab"])
+mana_cost = 15
+cooldown = 16.0
+skill_point_cost = 1
+ability_type = 0
+target_filter = 1
+effect_kind = 5
+radius = 0.0
+base_value = 100
+scaling_stat = "AGI"
+scaling_factor = 0.0
+duration = 4.0
+color = Color(0.3, 0.9, 1, 1)

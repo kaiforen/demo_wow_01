@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Ability" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"backstab"
+display_name = "Удар из тени"
+description = "Кинжал в спину: 10 + 80% ловкости урона ближайшему врагу."
+branch = "AGI"
+tier = 1
+mana_cost = 10
+cooldown = 5.0
+skill_point_cost = 1
+ability_type = 0
+target_filter = 0
+effect_kind = 0
+radius = 80.0
+base_value = 10
+scaling_stat = "AGI"
+scaling_factor = 0.8
+color = Color(0.5, 1, 0.5, 1)

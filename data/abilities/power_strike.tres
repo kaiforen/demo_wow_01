@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Ability" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"power_strike"
+display_name = "Мощный удар"
+description = "Концентрированный удар: 12 + 60% силы урона по текущей цели."
+branch = "STR"
+tier = 1
+mana_cost = 8
+cooldown = 4.0
+skill_point_cost = 1
+ability_type = 0
+target_filter = 0
+effect_kind = 0
+radius = 70.0
+base_value = 12
+scaling_stat = "STR"
+scaling_factor = 0.6
+color = Color(1, 0.45, 0.2, 1)

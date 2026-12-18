@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Ability" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"firebolt"
+display_name = "Огненная стрела"
+description = "Снаряд пламени: 14 + 90% интеллекта урона."
+branch = "INT"
+tier = 1
+mana_cost = 12
+cooldown = 3.5
+skill_point_cost = 1
+ability_type = 1
+target_filter = 0
+effect_kind = 0
+radius = 260.0
+base_value = 14
+scaling_stat = "INT"
+scaling_factor = 0.9
+projectile_speed = 420.0
+color = Color(1, 0.55, 0.1, 1)

@@ -1,5 +1,8 @@
 extends Node
 
+# События скиллбара (Этап 2 roadmap)
+signal ability_requested(ability_id: StringName)
+
 # Ссылка на CanvasLayer с HUD
 var hud: CanvasLayer
 
