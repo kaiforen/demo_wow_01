@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Ability" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"venom"
+display_name = "Ядовитое облако"
+description = "Облако токсинов: 4 ед. урона в сек в течение 6 сек всем врагам вокруг."
+branch = "INT"
+tier = 2
+requires = Array[StringName]([&"firebolt"])
+mana_cost = 22
+cooldown = 15.0
+skill_point_cost = 1
+ability_type = 2
+target_filter = 0
+effect_kind = 4
+radius = 120.0
+base_value = 4
+scaling_stat = "INT"
+scaling_factor = 0.25
+duration = 6.0
+tick_interval = 1.0
+color = Color(0.6, 1, 0.2, 1)
